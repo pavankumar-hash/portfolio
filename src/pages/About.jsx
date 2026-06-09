@@ -23,7 +23,7 @@ const About = () => {
       icon: <FaGraduationCap className="text-2xl" />,
       title: "Academic Foundation",
       description:
-        "2nd Year B.Tech in Computer Engineering, building strong fundamentals in DSA and computer science principles.",
+        "Throughout my academic journey, I developed a solid understanding of problem-solving, logical thinking, and system-level concepts, which now support my work as a Full Stack Developer.",
     },
     {
       icon: <FaCode className="text-2xl" />,
@@ -41,7 +41,7 @@ const About = () => {
       icon: <FaYoutube className="text-2xl" />,
       title: "Content Creator",
       description:
-        "Recently began content creation journey on YouTube @SkillCoder-By_Aadarsh, sharing knowledge and insights with the developer community.",
+        "My content is centered around Full Stack Development, JavaScript, MERN Stack,and Shopify development, with a focus on keeping things simple, practical, and easy to understand.",
     },
   ];
 
@@ -65,11 +65,10 @@ const About = () => {
       className={`${containerBg} min-h-screen py-20 transition-colors duration-300 relative overflow-hidden`}
     >
       <div
-        className={`absolute inset-0 pointer-events-none ${
-          isDark
-            ? "bg-gradient-to-br from-blue-950/10 via-transparent to-black/30"
-            : "bg-gradient-to-br from-blue-50/50 via-transparent to-blue-100/20"
-        }`}
+        className={`absolute inset-0 pointer-events-none ${isDark
+          ? "bg-gradient-to-br from-blue-950/10 via-transparent to-black/30"
+          : "bg-gradient-to-br from-blue-50/50 via-transparent to-blue-100/20"
+          }`}
       ></div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -96,22 +95,19 @@ const About = () => {
             Welcome to My Journey
           </h2>
           <p className={`text-lg leading-relaxed ${textPrimary} mb-4`}>
-            I'm{" "}
-            <span className="font-semibold text-blue-500">
-              Aadarsh Shrivastav
-            </span>
-            , a 2nd-year B.Tech student in Computer Engineering with a passion
-            for building scalable and user-centric applications. My development
-            journey began during my first year, starting with fundamental Data
-            Structures and Algorithms, which laid a strong foundation for my
-            technical growth.
+            I'm <span className="font-semibold text-blue-500">Pavan Kumar</span>
+            , My journey into development began with a deep dive into Data
+            Structures and Algorithms, where I developed strong problem-solving
+            skills and a logical approach to tackling complex challenges. This
+            foundation played a key role in shaping my development mindset.
           </p>
           <p className={`text-lg leading-relaxed ${textPrimary}`}>
-            Over time, I transitioned from theoretical concepts to practical
-            development, mastering web technologies from front-end basics to
-            full-stack application development. Today, I combine academic
-            excellence with hands-on experience, continuously pushing the
-            boundaries of what I can create.
+            As I grew, I transitioned from core concepts to real-world
+            development. I started with front-end technologies, crafting
+            responsive and intuitive user interfaces, and gradually moved into
+            back-end development, where I learned to design robust APIs and
+            manage databases efficiently. Today, I specialize in building
+            complete end-to-end applications.
           </p>
         </div>
 
@@ -164,11 +160,10 @@ const About = () => {
                   {skillGroup.items.map((skill, idx) => (
                     <span
                       key={idx}
-                      className={`px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-300 ${
-                        isDark
-                          ? "bg-blue-900/60 text-blue-300 border border-blue-700/50 hover:bg-blue-900"
-                          : "bg-blue-100 text-blue-700 border border-blue-200 hover:bg-blue-200"
-                      }`}
+                      className={`px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-300 ${isDark
+                        ? "bg-blue-900/60 text-blue-300 border border-blue-700/50 hover:bg-blue-900"
+                        : "bg-blue-100 text-blue-700 border border-blue-200 hover:bg-blue-200"
+                        }`}
                     >
                       {skill}
                     </span>
@@ -225,8 +220,7 @@ const About = () => {
                   Content Creator
                 </h3>
                 <p className={textPrimary}>
-                  YouTube channel @SkillCoder-By_Aadarsh sharing development
-                  insights
+                  My content is centered around Full Stack Development, JavaScript, MERN Stack,
                 </p>
               </div>
             </div>
@@ -253,30 +247,28 @@ const About = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="/work"
-              className={`px-8 py-3 rounded-lg font-semibold transition-all duration-300 inline-flex items-center justify-center gap-2 ${
-                isDark
-                  ? "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/50"
-                  : "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/30"
-              }`}
+              className={`px-8 py-3 rounded-lg font-semibold transition-all duration-300 inline-flex items-center justify-center gap-2 ${isDark
+                ? "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/50"
+                : "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/30"
+                }`}
             >
               View My Projects <FaArrowRight className="text-sm" />
             </a>
             <a
-              href="https://www.youtube.com/@SkillCoder-By_Aadarsh"
-              target="_blank"
+              href=""
+              target=""
               rel="noopener noreferrer"
-              className={`px-8 py-3 rounded-lg font-semibold border-2 transition-all duration-300 inline-flex items-center justify-center gap-2 ${
-                isDark
-                  ? "border-blue-400 text-blue-400 hover:bg-blue-950/50"
-                  : "border-blue-600 text-blue-600 hover:bg-blue-50"
-              }`}
+              className={`px-8 py-3 rounded-lg font-semibold border-2 transition-all duration-300 inline-flex items-center justify-center gap-2 ${isDark
+                ? "border-blue-400 text-blue-400 hover:bg-blue-950/50"
+                : "border-blue-600 text-blue-600 hover:bg-blue-50"
+                }`}
             >
               Watch My Videos <FaYoutube className="text-sm" />
             </a>
           </div>
         </div>
       </div>
-    </div>
+    </div >
   );
 };
 
